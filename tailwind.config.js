@@ -1,0 +1,111 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        'crimson': '#E63946',
+        'royal-gold': '#FFB703',
+        'deep-indigo': '#1A1B3A',
+        'midnight-purple': '#2D1B69',
+        'starlight': '#F1FAEE',
+        'mist': '#A8DADC',
+        'void-black': '#0D0D12',
+        'hp-green': '#06D6A0',
+        'hp-yellow': '#FFD166',
+        'hp-red': '#EF476F',
+        'buff-blue': '#4CC9F0',
+        'debuff-purple': '#9B5DE5',
+        'power-orange': '#F77F00',
+        'mental-cyan': '#00B4D8',
+        'stamina-lime': '#B5E48C',
+        'lucky-red': '#DC2626',
+        'lotus-pink': '#EC4899',
+        'dragon-green': '#059669',
+        'silk-purple': '#7C3AED',
+        'rarity-s': '#FFD700',
+        'rarity-a': '#9B5DE5',
+        'rarity-b': '#4CC9F0',
+        'rarity-c': '#A8DADC',
+        'light-blue': '#87CEEB',
+        'dark-grey': '#555555',
+        'character-gojo': '#87CEEB',
+        'character-itadori': '#EC4899',
+        'character-megumi': '#555555',
+        'character-naruto': '#FFD700',
+        'character-sasuke': '#6B21A8',
+        'character-itachi': '#B91C1C',
+      },
+      fontFamily: {
+        'heading': ['"Fredoka"', 'sans-serif'],
+        'body': ['"Noto Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', '"Fira Code"', 'monospace'],
+      },
+      boxShadow: {
+        'card-glow': '0 0 20px rgba(255,183,3,0.15)',
+        'card-hover': '0 8px 30px rgba(0,0,0,0.4)',
+        'battle': '0 0 40px rgba(239,71,111,0.2)',
+      },
+      animation: {
+        'fade-in': 'fade-in 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+        'fade-in-slow': 'fade-in 0.7s ease-out forwards',
+        'slide-up': 'slide-up 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+        'slide-up-sm': 'slide-up-sm 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+        'scale-in': 'scale-in 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+        'scale-in-subtle': 'scale-in-subtle 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+        'float-slow': 'float-slow 6s ease-in-out infinite',
+        'shimmer-glow': 'shimmer-glow 2.5s ease-in-out infinite',
+        'glow-pulse': 'glow-pulse 2s ease-in-out infinite',
+        'glow-pulse-fast': 'glow-pulse 1.2s ease-in-out infinite',
+        'battle-slide': 'battle-slide 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+        'hp-pulse': 'hp-pulse 1.5s ease-in-out infinite',
+      },
+      keyframes: {
+        'fade-in': {
+          from: { opacity: '0' },
+          to: { opacity: '1' },
+        },
+        'slide-up': {
+          from: { transform: 'translateY(24px)', opacity: '0' },
+          to: { transform: 'translateY(0)', opacity: '1' },
+        },
+        'slide-up-sm': {
+          from: { transform: 'translateY(12px)', opacity: '0' },
+          to: { transform: 'translateY(0)', opacity: '1' },
+        },
+        'scale-in': {
+          from: { transform: 'scale(0.9)', opacity: '0' },
+          to: { transform: 'scale(1)', opacity: '1' },
+        },
+        'scale-in-subtle': {
+          from: { transform: 'scale(0.97)', opacity: '0' },
+          to: { transform: 'scale(1)', opacity: '1' },
+        },
+        'float-slow': {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(-8px)' },
+        },
+        'shimmer-glow': {
+          '0%, 100%': { opacity: '0.3', filter: 'brightness(1)' },
+          '50%': { opacity: '0.6', filter: 'brightness(1.2)' },
+        },
+        'glow-pulse': {
+          '0%, 100%': { boxShadow: '0 0 8px rgba(255,183,3,0.15)' },
+          '50%': { boxShadow: '0 0 20px rgba(255,183,3,0.4)' },
+        },
+        'battle-slide': {
+          '0%': { transform: 'translateY(60px) scale(0.98)', opacity: '0' },
+          '100%': { transform: 'translateY(0) scale(1)', opacity: '1' },
+        },
+        'hp-pulse': {
+          '0%, 100%': { opacity: '1' },
+          '50%': { opacity: '0.6' },
+        },
+      },
+    },
+  },
+  plugins: [],
+}
